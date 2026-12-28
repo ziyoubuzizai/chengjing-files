@@ -18,6 +18,7 @@
 - 自定义黄色文件夹 + 橙红色放大镜图标，已嵌入 exe
 - 便携包第一层附带相对路径快捷方式 `橙镜文件.lnk`，换目录解压仍可启动
 - 提供单文件 exe 版：内嵌与 zip 版完全相同的组件（主程序、`rustyfiles_dialog.dll`、`rustyfiles-elevated.exe`），双击即用
+- 默认关闭后台常驻与托盘图标：关闭窗口即完全退出，运行时不显示托盘图标（un_in_background = false、hide_tray_icon = true）
 - 主程序 45.75 MB，zip 25.14 MB，单文件 exe 25.27 MB
 
 ## 说明
